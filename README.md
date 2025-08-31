@@ -1,0 +1,1 @@
+This repository was created in determination of making a solo project of my own. I'm not sure what I'm going to make for now, but let's initiate it and think about it. 
